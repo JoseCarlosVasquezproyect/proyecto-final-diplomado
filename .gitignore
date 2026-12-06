@@ -28,3 +28,9 @@ Thumbs.db
 # Generated / build files
 .gradle/
 **/ephemeral/
+
+# Supabase CLI
+supabase/.temp/
+
+# VS Code local settings
+.vscode/settings.json
